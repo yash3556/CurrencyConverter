@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.inputBox{
+    background: rgba(255,255,255,0.9);
+    height: 120px;
+    width: 100%;
+    border-radius: 15px;
+    color: #333;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    animation: fadeIn 1s ease-out;
+}
+
+.inputBox:hover{
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#lab,#lab1{
+      font-size: 18px;
+      padding: 5px;
+      margin-top: 5px;
+      color: #555;
+      font-weight: bold;
+}
+
+#lab{
+    margin-right: 10px;
+}
+
+#text{
+    margin-right: 10px;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border: 2px solid #ddd;
+    height: 40px;
+    width: 200px;
+    font-weight: bold;
+    outline: none;
+    border-radius: 10px;
+    padding: 5px 10px;
+    transition: all 0.3s ease;
+    background: rgba(255,255,255,0.8);
+}
+
+#text:focus{
+    border-color: #667eea;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+    transform: scale(1.02);
+}
+
+#selectCurrency{
+    font-size: 16px;
+    width: 120px;
+    height: 40px;
+    border: 2px solid #ddd;
+    background: rgba(255,255,255,0.8);
+    border-radius: 10px;
+    font-weight: bold;
+    outline: none;
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+
+#selectCurrency:focus{
+    border-color: #667eea;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+    transform: scale(1.02);
+}
+
+.grids{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .inputBox {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+  }
+  #text {
+    width: 150px;
+    font-size: 18px;
+  }
+  #selectCurrency {
+    width: 100px;
+    font-size: 14px;
+  }
+  #lab, #lab1 {
+    font-size: 16px;
+  }
+}
+    margin-left: 25%;
+}
